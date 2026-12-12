@@ -35,29 +35,31 @@ Refer to `MARKETING ROI TRACKER.docx` for the detailed project documentation and
 
 ## Screenshots
 
-### 1. Custom Object
-![Custom Object](Screenshots/01-Custom-Object.png)
+### Salesforce Project Implementation
 
-### 2. Fields and Relationships
-![Fields](Screenshots/02-Fields.png)
+![Screenshot 1](Screenshots/Screenshot%202026-12-11%20212457.png)
 
-### 3. ROI Formula
-![ROI Formula](Screenshots/03-ROI-Formula.png)
+![Screenshot 2](Screenshots/Screenshot%202026-12-11%20213931.png)
 
-### 4. Validation Rules
-![Validation Rules](Screenshots/04-Validation-Rules.png)
+![Screenshot 3](Screenshots/Screenshot%202026-12-11%20215008.png)
 
-### 5. Record-Triggered Flow
-![Flow](Screenshots/05-Record-Triggered-Flow.png)
+![Screenshot 4](Screenshots/Screenshot%202026-12-11%20215504.png)
 
-### 6. Approval Process
-![Approval Process](Screenshots/06-Approval-Process.png)
+![Screenshot 5](Screenshots/Screenshot%202026-12-11%20220006.png)
 
-### 7. Reports
-![Reports](Screenshots/07-Reports.png)
+![Screenshot 6](Screenshots/Screenshot%202026-12-12%20132530.png)
 
-### 8. Dashboard
-![Dashboard](Screenshots/08-Dashboard.png)
+![Screenshot 7](Screenshots/Screenshot%202026-12-12%20133045.png)
+
+![Screenshot 8](Screenshots/Screenshot%202026-12-12%20133449.png)
+
+![Screenshot 9](Screenshots/Screenshot%202026-12-12%20133724.png)
+
+![Screenshot 10](Screenshots/Screenshot%202026-12-12%20134036.png)
+
+![Screenshot 11](Screenshots/Screenshot%202026-12-12%20141233.png)
+
+![Screenshot 12](Screenshots/Screenshot%202026-12-12%20141552.png)
 
 ## Demo Video
 To be added.
